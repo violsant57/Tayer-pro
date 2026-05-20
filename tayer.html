@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taller Mecánico Profesional | Servicio Automotriz | 283-107-3934</title>
+  <meta name="description" content="Taller de autoreparaciones en Veracruz. Diagnóstico por computadora, frenos, suspensión, clutch, motor. Garantía por escrito. Tel: 283-107-3934">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --rojo: #D90429;
+      --negro: #0B090A;
+      --gris: #161A1D;
+      --blanco: #F5F3F4;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { 
+      font-family: 'Roboto', sans-serif; 
+      background: var(--blanco); 
+      color: var(--negro);
+    }
+    h1, h2, h3 { font-family: 'Oswald', sans-serif; text-transform: uppercase; }
+    
+    /* NAV */
+    .nav {
+      background: var(--negro);
+      padding: 15px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+    .nav-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo { color: white; font-size: 24px; font-family: 'Oswald'; }
+    .logo span { color: var(--rojo); }
+    .nav-btn {
+      background: var(--rojo);
+      color: white;
+      padding: 12px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: 0.3s;
+    }
+    .nav-btn:hover { background: #a50320; transform: scale(1.05); }
+    
+    /* HERO */
+    .hero {
+      background: linear-gradient(rgba(11,9,10,0.8), rgba(11,9,10,0.8)), url('https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?q=80&w=1974') center/cover;
+      color: white;
+      text-align: center;
+      padding: 120px 20px;
+    }
+    .hero h1 { font-size: 56px; line-height: 1.1; margin-bottom: 20px; }
+    .hero h1 span { color: var(--rojo); }
+    .hero p { font-size: 20px; max-width: 600px; margin: 0 auto 30px; opacity: 0.9; }
+    .btn { 
+      display: inline-block; 
+      padding: 16px 35px; 
+      margin: 10px;
+      border-radius: 5px; 
+      font-size: 18px; 
+      font-weight: 700;
+      text-decoration: none;
+      transition: 0.3s;
+      text-transform: uppercase;
+    }
+    .btn-primary { background: var(--rojo); color: white; }
+    .btn-secondary { background: transparent; color: white; border: 2px solid white; }
+    .btn:hover { transform: translateY(-3px); }
+    
+    .container { max-width: 1200px; margin: 0 auto; padding: 80px 20px; }
+    .section-title {
+      text-align: center;
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+    .section-subtitle {
+      text-align: center;
+      color: #555;
+      max-width: 600px;
+      margin: 0 auto 50px;
+    }
+    .section-title span { color: var(--rojo); }
+    
+    /* SERVICIOS */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      transition: 0.3s;
+      border-bottom: 4px solid transparent;
+    }
+    .card:hover { transform: translateY(-10px); border-bottom: 4px solid var(--rojo); }
+    .card-img { height: 220px; background: var(--gris); }
+    .card-img img { width: 100%; height: 100%; object-fit: cover; }
+    .card-body { padding: 25px; }
+    .card-body h3 { font-size: 24px; margin-bottom: 10px; color: var(--negro); }
+    .card-body i { color: var(--rojo); margin-right: 10px; font-size: 20px; }
+    
+    /* POR QUÉ NOSOTROS */
+    .why-us {
+      background: var(--gris);
+      color: white;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 40px;
+      text-align: center;
+    }
+    .feature i {
+      font-size: 50px;
+      color: var(--rojo);
+      margin-bottom: 20px;
+    }
+    .feature h3 { font-size: 22px; margin-bottom: 10px; }
+    
+    /* CTA */
+    .cta {
+      background: var(--rojo);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .cta h2 { font-size: 40px; margin-bottom: 20px; }
+    
+    /* FOOTER */
+    .footer {
+      background: var(--negro);
+      color: #aaa;
+      padding: 50px 20px;
+    }
+    .footer-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 40px;
+    }
+    .footer h3 { color: white; margin-bottom: 20px; }
+    .footer a { color: #aaa; text-decoration: none; }
+    .footer a:hover { color: var(--rojo); }
+    .footer-bottom {
+      text-align: center;
+      padding-top: 30px;
+      margin-top: 30px;
+      border-top: 1px solid #333;
+    }
+    
+    .whatsapp-float {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background: #25D366;
+      color: white;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 30px;
+      line-height: 60px;
+      z-index: 100;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+      70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+    }
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 38px; }
+      .section-title { font-size: 32px; }
+      .nav-content { flex-direction: column; gap: 15px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-content">
+      <div class="logo">TALLER <span>PRO</span></div>
+      <a href="https://wa.me/5212831073934?text=Hola,%20quiero%20agendar%20una%20cita" class="nav-btn">
+        <i class="fab fa-whatsapp"></i> 283-107-3934
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <h1>Servicio Automotriz <span>Profesional</span></h1>
+    <p>Diagnóstico por computadora, mecánica general y eléctrica. Trabajos 100% garantizados por escrito.</p>
+    <a href="#servicios" class="btn btn-primary">Ver Servicios</a>
+    <a href="tel:2831073934" class="btn btn-secondary">Llamar Ahora</a>
+  </header>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" class="container">
+    <h2 class="section-title">Nuestros <span>Servicios</span></h2>
+    <p class="section-subtitle">Contamos con equipo especializado y técnicos certificados para dejar tu auto como nuevo.</p>
+    
+    <div class="grid">
+      <div class="card">
+        <div class="card-img">
+          <img src="t1.jpeg" alt="Diagnóstico por computadora">
+        </div>
+        <div class="card-body">
+          <h3><i class="fas fa-laptop-code"></i>Diagnóstico Scanner</h3>
+          <p>Detectamos fallas electrónicas exactas en motor, transmisión y ABS. Sin adivinar, vamos directo al problema.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">
+          <img src="t2.jpeg" alt="Servicio de frenos">
+        </div>
+        <div class="card-body">
+          <h3><i class="fas fa-car-burst"></i>Sistema de Frenos</h3>
+          <p>Cambio de balatas, rectificado de discos, reparación de ABS. Tu seguridad es primero, sin rechinidos.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">
+          <img src="t3.jpeg" alt="Suspensión">
+        </div>
+        <div class="card-body">
+          <h3><i class="fas fa-car-side"></i>Suspensión y Dirección</h3>
+          <p>Amortiguadores, rótulas, terminales, alineación. Elimina ruidos y vibraciones al manejar.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">
+          <img src="t4.jpeg" alt="Afinación de motor">
+        </div>
+        <div class="card-body">
+          <h3><i class="fas fa-oil-can"></i>Afinación Mayor</h3>
+          <p>Cambio de aceite, bujías, filtros, lavado de inyectores. Mejora potencia y ahorra gasolina.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">
+          <img src="t5.jpeg" alt="Clutch">
+        </div>
+        <div class="card-body">
+          <h3><i class="fas fa-gears"></i>Clutch y Transmisión</h3>
+          <p>Reparación y cambio de clutch, servicio a transmisión estándar y automática. Cambios suaves garantizados.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">
+          <img src="t6.jpeg" alt="Sistema eléctrico">
+        </div>
+        <div class="card-body">
+          <h3><i class="fas fa-car-battery"></i>Sistema Eléctrico</h3>
+          <p>Marchas, alternadores, cortos, instalación de accesorios. Solucionamos cualquier falla eléctrica.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POR QUÉ NOSOTROS -->
+  <section class="why-us">
+    <div class="container">
+      <h2 class="section-title" style="color: white;">¿Por Qué <span>Confiar</span> en Nosotros?</h2>
+      <div class="features">
+        <div class="feature">
+          <i class="fas fa-award"></i>
+          <h3>Garantía por Escrito</h3>
+          <p>Todos nuestros trabajos tienen garantía real. Si falla, lo arreglamos sin costo.</p>
+        </div>
+        <div class="feature">
+          <i class="fas fa-user-tie"></i>
+          <h3>Técnicos Certificados</h3>
+          <p>Personal capacitado y con experiencia en todas las marcas: Chevy, Tsuru, VW, Nissan, Ford.</p>
+        </div>
+        <div class="feature">
+          <i class="fas fa-dollar-sign"></i>
+          <h3>Precios Justos</h3>
+          <p>Te cotizamos antes de empezar. Sin sorpresas ni cobros extra al final.</p>
+        </div>
+        <div class="feature">
+          <i class="fas fa-stopwatch"></i>
+          <h3>Entrega a Tiempo</h3>
+          <p>Respetamos tu tiempo. Te decimos cuándo queda listo y cumplimos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <h2>¿Tu auto tiene una falla?</h2>
+    <p style="font-size: 20px; margin-bottom: 30px;">Agenda tu diagnóstico. La revisión no tiene costo con tu servicio.</p>
+    <a href="https://wa.me/5212831073934?text=Hola,%20mi%20carro%20tiene%20una%20falla%20y%20quiero%20agendar%20diagnóstico" class="btn btn-secondary">
+      <i class="fab fa-whatsapp"></i> Agendar por WhatsApp
+    </a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h3>TALLER <span style="color:var(--rojo)">PRO</span></h3>
+        <p>Especialistas en mecánica automotriz con más de 10 años de experiencia. Honestidad y calidad que se nota.</p>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <p><i class="fas fa-phone"></i> <a href="tel:2831073934">283-107-3934</a></p>
+        <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/5212831073934">WhatsApp Directo</a></p>
+        <p><i class="fas fa-map-marker-alt"></i> sabanetas, Ver. [Pon tu dirección]</p>
+      </div>
+      <div>
+        <h3>Horario</h3>
+        <p>Lunes - Viernes: 9:00 am - 6:00 pm</p>
+        <p>Sábado: 9:00 am - 2:00 pm</p>
+        <p>Domingo: Cerrado</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Taller Pro Autoreparaciones. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- BOTÓN FLOTANTE WHATSAPP -->
+  <a href="https://wa.me/5212831073934" class="whatsapp-float">
+    <i class="fab fa-whatsapp contamos en la comunidad de sabanetas"></i>
+  </a>
+
+</body>
+</html>
